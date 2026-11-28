@@ -88,7 +88,7 @@ Dashboard Showcase
 
 1. Executive Overview
    
-![Executive Overview Dashboard](executive-overview.png)
+![Executive Overview Dashboard](Executive%20Overview.png)
 
 The Executive Overview dashboard provides a high-level view of the company's financial performance, combining key financial indicators, monthly trends, annual comparisons, route revenue, customer profitability, and estimated profit margin.
 
