@@ -111,7 +111,7 @@ Key Insights:
 
 2. Operations & Delivery Performance
    
-![Logitrack---Logistics-Analytics](Operations-&-Delivery-Performance.png)
+![Operations & Delivery Performance Dashboard](Operations%20%26%20Delivery%20Performance.png)
 
 This dashboard examines delivery and operational performance, focusing on trip volume, delivery timeliness, routes, facilities, revenue, distance, and trip-related operational metrics.
 
@@ -135,7 +135,7 @@ Key Insights:
 
 3. Driver & Fleet Performance
 
-![Driver & Fleet](driver-and-fleet-performance.png)
+![Driver & Fleet Performance Dashboard](Driver%20and%20Fleet%20Performance.png)
 
 This dashboard examines driver and fleet performance through fleet utilization, driver activity, fuel efficiency, completed trips, and vehicle-level utilization.
 
@@ -158,7 +158,7 @@ Key Insights:
 
 4. Fuel & Maintenance Efficiency
 
-![Fuel & Maintenance](fuel-and-maintenance-efficiency.png)
+![Fuel & Maintenance Efficiency Dashboard](Fuel%20and%20Maintenance%20Efficiency.png)
 
 This dashboard examines fuel expenditure, fuel consumption, fuel pricing, fuel cost per mile, maintenance costs, maintenance types, and route-level cost distribution.
 
@@ -181,7 +181,7 @@ Key Insights:
 
 5. Customer & Safety Performance
 
-![Customer & Safety](customer-and-safety-performance.png)
+![Customer & Safety Performance Dashboard](Customer%20and%20Safety%20Performance.png)
 
 This dashboard examines customer revenue trends, customer activity, load distribution by customer type, safety incidents, and preventable versus non-preventable incidents.
 
