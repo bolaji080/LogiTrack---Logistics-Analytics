@@ -111,7 +111,7 @@ Key Insights:
 
 2. Operations & Delivery Performance
    
-![Operations & Delivery](operations-&-delivery-performance.png)
+![Logitrack---Logistics-Analytics](Operations&DeliveryPerformance.png)
 
 This dashboard examines delivery and operational performance, focusing on trip volume, delivery timeliness, routes, facilities, revenue, distance, and trip-related operational metrics.
 
